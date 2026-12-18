@@ -1,14 +1,22 @@
 package com.example.usedcars;
 
+import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
 import android.text.TextUtils;
+import android.view.KeyEvent;
 import android.view.View;
+import android.view.inputmethod.EditorInfo;
+import android.view.inputmethod.InputMethodManager;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import androidx.activity.result.ActivityResult;
+import androidx.activity.result.ActivityResultCallback;
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
@@ -31,7 +39,29 @@ public class MainActivity extends AppCompatActivity implements CarAdapter.OnCarC
     private EditText etMaxPrice;
     private TextView tvResultsCount;
     private TextView tvEmptyState;
+    private RecyclerView rvCars;
     private CarAdapter carAdapter;
+
+    /**
+     * Starts AddCarActivity and clears the filters when a listing was published,
+     * so the new car is always visible on return.
+     */
+    private final ActivityResultLauncher<Intent> addCarLauncher = registerForActivityResult(
+            new ActivityResultContracts.StartActivityForResult(),
+            new ActivityResultCallback<ActivityResult>() {
+                @Override
+                public void onActivityResult(ActivityResult result) {
+                    if (result.getResultCode() == RESULT_OK) {
+                        etSearch.setText("");
+                        etMaxPrice.setText("");
+                        etMaxPrice.setError(null);
+                        applyFilters();
+                        rvCars.scrollToPosition(0);
+                        Toast.makeText(MainActivity.this,
+                                R.string.toast_listing_published, Toast.LENGTH_SHORT).show();
+                    }
+                }
+            });
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -43,7 +73,7 @@ public class MainActivity extends AppCompatActivity implements CarAdapter.OnCarC
         etMaxPrice = findViewById(R.id.etMaxPrice);
         tvResultsCount = findViewById(R.id.tvResultsCount);
         tvEmptyState = findViewById(R.id.tvEmptyState);
-        RecyclerView rvCars = findViewById(R.id.rvCars);
+        rvCars = findViewById(R.id.rvCars);
 
         Button btnFilter = findViewById(R.id.btnFilter);
         Button btnReset = findViewById(R.id.btnReset);
@@ -54,6 +84,19 @@ public class MainActivity extends AppCompatActivity implements CarAdapter.OnCarC
         rvCars.setLayoutManager(new LinearLayoutManager(this));
         carAdapter = new CarAdapter(CarData.getAllCars(), this);
         rvCars.setAdapter(carAdapter);
+
+        // The keyboard's search key applies the filters too, instead of doing nothing
+        etSearch.setOnEditorActionListener(new TextView.OnEditorActionListener() {
+            @Override
+            public boolean onEditorAction(TextView v, int actionId, KeyEvent event) {
+                if (actionId == EditorInfo.IME_ACTION_SEARCH) {
+                    applyFilters();
+                    hideKeyboard(v);
+                    return true;
+                }
+                return false;
+            }
+        });
 
         // Filter button applies search text and optional max price
         btnFilter.setOnClickListener(new View.OnClickListener() {
@@ -79,7 +122,7 @@ public class MainActivity extends AppCompatActivity implements CarAdapter.OnCarC
             @Override
             public void onClick(View v) {
                 Intent intent = new Intent(MainActivity.this, AddCarActivity.class);
-                startActivity(intent);
+                addCarLauncher.launch(intent);
             }
         });
 
@@ -143,8 +186,20 @@ public class MainActivity extends AppCompatActivity implements CarAdapter.OnCarC
         }
 
         carAdapter.updateList(filteredCars);
-        tvResultsCount.setText(getString(R.string.results_count_format, filteredCars.size()));
+        int count = filteredCars.size();
+        tvResultsCount.setText(getResources().getQuantityString(R.plurals.results_count, count, count));
         tvEmptyState.setVisibility(filteredCars.isEmpty() ? View.VISIBLE : View.GONE);
+    }
+
+    /**
+     * Hides the soft keyboard after the search key is pressed.
+     */
+    private void hideKeyboard(View view) {
+        InputMethodManager imm =
+                (InputMethodManager) getSystemService(Context.INPUT_METHOD_SERVICE);
+        if (imm != null) {
+            imm.hideSoftInputFromWindow(view.getWindowToken(), 0);
+        }
     }
 
     /**

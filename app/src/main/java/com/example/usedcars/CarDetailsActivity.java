@@ -65,8 +65,8 @@ public class CarDetailsActivity extends AppCompatActivity {
         tvModel.setText(car.getModel());
         tvYear.setText(String.valueOf(car.getYear()));
         tvDescription.setText(car.getDescription());
-        tvSellerName.setText(getString(R.string.label_seller_name) + ": " + car.getSellerName());
-        tvSellerPhone.setText(getString(R.string.label_seller_phone) + ": " + car.getSellerPhone());
+        tvSellerName.setText(getString(R.string.detail_seller_name_format, car.getSellerName()));
+        tvSellerPhone.setText(getString(R.string.detail_seller_phone_format, car.getSellerPhone()));
 
         // Show an AlertDialog asking confirmation before opening the phone dialer
         btnContactSeller.setOnClickListener(new View.OnClickListener() {

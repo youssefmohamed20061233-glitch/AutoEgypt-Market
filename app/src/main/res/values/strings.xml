@@ -6,13 +6,16 @@
     <string name="main_subtitle">Trusted Used Cars in Egypt</string>
     <string name="btn_about">About</string>
     <string name="hint_search_car">Search brand or model (e.g. Toyota)</string>
-    <string name="hint_max_price">Max price (EGP)</string>
+    <string name="hint_max_price">Max price</string>
     <string name="btn_filter">Filter</string>
     <string name="btn_reset">Reset</string>
     <string name="btn_sell_car">Sell Your Car</string>
     <string name="empty_cars_message">No cars match your search criteria.</string>
     <string name="year_format">Model %1$d</string>
-    <string name="results_count_format">Showing %1$d cars</string>
+    <plurals name="results_count">
+        <item quantity="one">Showing %1$d car</item>
+        <item quantity="other">Showing %1$d cars</item>
+    </plurals>
 
     <!-- Car Details Screen -->
     <string name="details_title">Car Details</string>
@@ -20,11 +23,10 @@
     <string name="label_brand">Brand</string>
     <string name="label_model">Model</string>
     <string name="label_year">Year</string>
-    <string name="label_price">Price</string>
     <string name="label_description">Description</string>
     <string name="label_seller_info">Seller Information</string>
-    <string name="label_seller_name">Seller</string>
-    <string name="label_seller_phone">Phone</string>
+    <string name="detail_seller_name_format">Seller: %1$s</string>
+    <string name="detail_seller_phone_format">Phone: %1$s</string>
     <string name="btn_contact_seller">Contact Seller</string>
     <string name="dialog_call_title">Contact Seller</string>
     <string name="dialog_call_message">Do you want to open the phone dialer to call %1$s (%2$s)?</string>
@@ -36,27 +38,30 @@
     <!-- Add Car Screen -->
     <string name="add_car_title">Sell Your Car</string>
     <string name="add_car_subtitle">Fill in your car details to publish a listing</string>
-    <string name="hint_brand">Brand (e.g. Toyota)</string>
-    <string name="hint_model">Model (e.g. Corolla)</string>
-    <string name="hint_year">Manufacturing Year (e.g. 2020)</string>
-    <string name="hint_price">Asking Price in EGP (e.g. 850000)</string>
-    <string name="hint_description">Description (mileage, condition, city...)</string>
-    <string name="hint_seller_name">Your Name</string>
-    <string name="hint_seller_phone">Phone Number (e.g. 01012345678)</string>
     <string name="checkbox_agree">I agree to share my contact details with buyers</string>
     <string name="btn_submit_car">Publish Listing</string>
 
+    <!-- Field labels for the Sell Your Car form -->
+    <string name="label_field_brand">Brand (e.g. Toyota)</string>
+    <string name="label_field_model">Model (e.g. Corolla)</string>
+    <string name="label_field_year">Manufacturing year (e.g. 2020)</string>
+    <string name="label_field_price">Asking price in EGP (e.g. 850000)</string>
+    <string name="label_field_description">Description (mileage, condition, city)</string>
+    <string name="label_field_seller_name">Your name (e.g. Ahmed Hassan)</string>
+    <string name="label_field_seller_phone">Phone number (e.g. 01012345678)</string>
+
     <!-- Validation Messages -->
     <string name="error_required">This field is required</string>
-    <string name="error_invalid_year">Enter a valid year (1950 - 2027)</string>
+    <string name="error_invalid_year">Enter a valid year (1950 - %1$d)</string>
     <string name="error_invalid_price">Enter a valid price greater than 0</string>
-    <string name="error_invalid_phone">Enter a valid phone number (at least 8 digits)</string>
+    <string name="error_invalid_phone">Enter a valid phone number (8-15 digits)</string>
     <string name="toast_fix_errors">Please fix the highlighted errors first</string>
     <string name="toast_agree_terms">Please agree to share your contact details</string>
     <string name="dialog_submit_title">Confirm Listing</string>
     <string name="dialog_submit_message">Publish %1$s %2$s (%3$d) for %4$s?</string>
     <string name="dialog_submit_confirm">Publish</string>
     <string name="toast_car_added">Your car listing has been added!</string>
+    <string name="toast_listing_published">Listing published. Filters cleared.</string>
 
     <!-- About Screen -->
     <string name="about_title">About AutoEgypt Market</string>

@@ -68,87 +68,143 @@
                     android:textColor="@color/color_text_secondary"
                     android:textSize="14sp" />
 
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:labelFor="@id/etBrand"
+                    android:text="@string/label_field_brand"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
                 <EditText
                     android:id="@+id/etBrand"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="14dp"
+                    android:layout_marginTop="6dp"
                     android:background="@drawable/bg_input"
-                    android:hint="@string/hint_brand"
                     android:inputType="textCapWords"
                     android:maxLines="1"
                     android:textColor="@color/color_text_primary"
                     android:textSize="15sp" />
 
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:labelFor="@id/etModel"
+                    android:text="@string/label_field_model"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
                 <EditText
                     android:id="@+id/etModel"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
+                    android:layout_marginTop="6dp"
                     android:background="@drawable/bg_input"
-                    android:hint="@string/hint_model"
                     android:inputType="textCapWords"
                     android:maxLines="1"
                     android:textColor="@color/color_text_primary"
                     android:textSize="15sp" />
 
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:labelFor="@id/etYear"
+                    android:text="@string/label_field_year"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
                 <EditText
                     android:id="@+id/etYear"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
+                    android:layout_marginTop="6dp"
                     android:background="@drawable/bg_input"
-                    android:hint="@string/hint_year"
                     android:inputType="number"
                     android:maxLength="4"
                     android:maxLines="1"
                     android:textColor="@color/color_text_primary"
                     android:textSize="15sp" />
 
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:labelFor="@id/etPrice"
+                    android:text="@string/label_field_price"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
                 <EditText
                     android:id="@+id/etPrice"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
+                    android:layout_marginTop="6dp"
                     android:background="@drawable/bg_input"
-                    android:hint="@string/hint_price"
                     android:inputType="numberDecimal"
                     android:maxLines="1"
                     android:textColor="@color/color_text_primary"
                     android:textSize="15sp" />
 
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:labelFor="@id/etDescription"
+                    android:text="@string/label_field_description"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
                 <EditText
                     android:id="@+id/etDescription"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
+                    android:layout_marginTop="6dp"
                     android:background="@drawable/bg_input"
-                    android:gravity="top|start"
-                    android:hint="@string/hint_description"
                     android:inputType="textMultiLine|textCapSentences"
+                    android:gravity="top|start"
                     android:minLines="3"
                     android:textColor="@color/color_text_primary"
                     android:textSize="15sp" />
 
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:labelFor="@id/etSellerName"
+                    android:text="@string/label_field_seller_name"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
                 <EditText
                     android:id="@+id/etSellerName"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
+                    android:layout_marginTop="6dp"
                     android:background="@drawable/bg_input"
-                    android:hint="@string/hint_seller_name"
                     android:inputType="textPersonName|textCapWords"
                     android:maxLines="1"
                     android:textColor="@color/color_text_primary"
                     android:textSize="15sp" />
 
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:labelFor="@id/etSellerPhone"
+                    android:text="@string/label_field_seller_phone"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
                 <EditText
                     android:id="@+id/etSellerPhone"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
+                    android:layout_marginTop="6dp"
                     android:background="@drawable/bg_input"
-                    android:hint="@string/hint_seller_phone"
                     android:inputType="phone"
                     android:maxLines="1"
                     android:textColor="@color/color_text_primary"

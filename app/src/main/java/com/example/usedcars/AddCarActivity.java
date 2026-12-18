@@ -15,6 +15,8 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.example.usedcars.data.CarData;
 import com.example.usedcars.model.Car;
 
+import java.util.Calendar;
+
 /**
  * Form screen allowing a user to publish a new used car listing into memory.
  */
@@ -63,6 +65,18 @@ public class AddCarActivity extends AppCompatActivity {
     }
 
     /**
+     * Accepts digits with optional spaces, dashes, brackets and one leading plus,
+     * and requires 8 to 15 digits so text such as "abcdefgh" is rejected.
+     */
+    private boolean isValidPhone(String phone) {
+        if (!phone.matches("[+]?[0-9\\s\\-()]+")) {
+            return false;
+        }
+        int digits = phone.replaceAll("[^0-9]", "").length();
+        return digits >= 8 && digits <= 15;
+    }
+
+    /**
      * Validates all form fields, shows field errors and Toasts if invalid,
      * and opens a confirmation AlertDialog before saving the car to CarData.
      */
@@ -86,6 +100,7 @@ public class AddCarActivity extends AppCompatActivity {
             hasError = true;
         }
 
+        int currentYear = Calendar.getInstance().get(Calendar.YEAR);
         int year = 0;
         if (TextUtils.isEmpty(yearStr)) {
             etYear.setError(getString(R.string.error_required));
@@ -93,12 +108,12 @@ public class AddCarActivity extends AppCompatActivity {
         } else {
             try {
                 year = Integer.parseInt(yearStr);
-                if (year < 1950 || year > 2027) {
-                    etYear.setError(getString(R.string.error_invalid_year));
+                if (year < 1950 || year > currentYear) {
+                    etYear.setError(getString(R.string.error_invalid_year, currentYear));
                     hasError = true;
                 }
             } catch (NumberFormatException e) {
-                etYear.setError(getString(R.string.error_invalid_year));
+                etYear.setError(getString(R.string.error_invalid_year, currentYear));
                 hasError = true;
             }
         }
@@ -131,7 +146,7 @@ public class AddCarActivity extends AppCompatActivity {
         if (TextUtils.isEmpty(sellerPhone)) {
             etSellerPhone.setError(getString(R.string.error_required));
             hasError = true;
-        } else if (sellerPhone.length() < 8) {
+        } else if (!isValidPhone(sellerPhone)) {
             etSellerPhone.setError(getString(R.string.error_invalid_phone));
             hasError = true;
         }
@@ -163,6 +178,8 @@ public class AddCarActivity extends AppCompatActivity {
                     public void onClick(DialogInterface dialog, int which) {
                         CarData.addCar(newCar);
                         Toast.makeText(AddCarActivity.this, R.string.toast_car_added, Toast.LENGTH_SHORT).show();
+                        // Tell MainActivity a listing was published so it can clear the filters
+                        setResult(RESULT_OK);
                         finish();
                     }
                 })
