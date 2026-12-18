@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سيارات مستعملة للبيع في مصر | أوتو إيجيبت ماركت</title>
+<meta name="description" content="أوتو إيجيبت ماركت — سوق السيارات الجديدة والمستعملة في مصر. تصفح آلاف السيارات، فلتر بالسعر والماركة والمدينة، وأضف عربيتك للبيع.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <div class="r">
+    <span>خدمة العملاء <strong class="num">16789</strong></span>
+    <span class="sep"></span>
+    <span>السبت – الخميس، 9 ص – 6 م</span>
+  </div>
+  <div class="l">
+    <a href="#" id="topSell">بيع سيارتك</a>
+    <span class="sep"></span>
+    <a href="#">تسجيل الدخول</a>
+    <span class="sep"></span>
+    <a href="#">English</a>
+  </div>
+</div></div>
+
+<div class="header"><div class="wrap">
+  <div class="logo" id="logo">
+    <span class="ar">أوتو إيجيبت</span>
+    <span class="en">AUTOEGYPT MARKET</span>
+  </div>
+  <div class="searchgroup">
+    <div class="selwrap">
+      <select id="condSelect" aria-label="نوع السيارة">
+        <option value="used">مستعملة</option>
+        <option value="new">جديدة</option>
+        <option value="all">كل السيارات</option>
+      </select>
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#6B7887" stroke-width="2.6"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+    <div class="field">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="ابحث عن ماركة، موديل، أو سنة صنع…" autocomplete="off">
+    </div>
+    <button class="go" id="searchBtn">بحث</button>
+  </div>
+  <div class="hactions">
+    <button class="haction" id="favBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20s-7-4.4-7-9.3A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.7C19 15.6 12 20 12 20z"/></svg>المفضلة</button>
+    <button class="haction"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.4"/><path d="M4.8 20c.9-3.5 3.7-5.4 7.2-5.4s6.3 1.9 7.2 5.4"/></svg>حسابي</button>
+  </div>
+</div></div>
+
+<div class="nav"><div class="wrap">
+  <a href="#" class="on">سيارات مستعملة</a>
+  <a href="#">سيارات جديدة</a>
+  <a href="#">سيارات كهربائية</a>
+  <a href="#">معارض وموزعون</a>
+  <a href="#">أسعار السيارات</a>
+  <a href="#">الفحص الفني</a>
+  <a href="#">التقسيط</a>
+  <a href="#">الأخبار والمقالات</a>
+  <button class="sell" id="navSell"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>أضف عربيتك للبيع</button>
+</div></div>
+
+<div class="page"><div class="wrap">
+
+  <!-- ============ listing ============ -->
+  <div id="listView">
+    <div class="crumbs"><span>الرئيسية</span><span>/</span><b>سيارات مستعملة</b></div>
+
+    <div class="phead">
+      <div>
+        <h1>سيارات مستعملة للبيع في مصر</h1>
+        <div class="meta"><b class="num" id="resultCount">0</b> سيارة معروضة من <b class="num">1,240</b> معرضًا وتاجرًا معتمدًا</div>
+      </div>
+      <div class="sortbox">
+        <span>ترتيب حسب</span>
+        <select id="sort">
+          <option value="new">الأحدث أولًا</option>
+          <option value="price-asc">الأقل سعرًا</option>
+          <option value="price-desc">الأعلى سعرًا</option>
+          <option value="km-asc">الأقل كيلومترات</option>
+          <option value="year-desc">الأحدث سنة صنع</option>
+        </select>
+        <div class="viewtoggle">
+          <span class="on"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></span>
+          <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="chips" id="chips">
+      <button class="chip on" data-chip="all">كل السيارات</button>
+      <button class="chip" data-chip="تويوتا">تويوتا</button>
+      <button class="chip" data-chip="هيونداي">هيونداي</button>
+      <button class="chip" data-chip="رينو">رينو</button>
+      <button class="chip" data-chip="مرسيدس">مرسيدس</button>
+      <button class="chip" data-chip="price-500">أقل من 500 ألف</button>
+      <button class="chip" data-chip="km-100">أقل من 100 ألف كم</button>
+    </div>
+
+    <div class="trust">
+      <div><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 2.6v5.9c0 4.3-2.9 7.6-7 9.5-4.1-1.9-7-5.2-7-9.5V5.6z"/><path d="M9 12l2.1 2.1L15.2 10"/></svg><span><b>فحص فني</b> 200 نقطة لكل عربية</span></div>
+      <div><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="6.5" width="18" height="12" rx="2"/><path d="M3 10.5h18"/></svg><span><b>تقسيط فوري</b> حتى 60 شهرًا</span></div>
+      <div><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 12a8 8 0 1 1 8 8"/><path d="M4 12H2.5M4 12l2.5-2.5M4 12l2.5 2.5"/><circle cx="12" cy="12" r="2.4"/></svg><span><b>صور 360°</b> من داخل العربية</span></div>
+      <div><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7.5-4.2-7.5-9.7V5.4L12 3l7.5 2.4v5.9C19.5 16.8 12 21 12 21z"/><path d="M12 8.6v4.2M12 15.6v.1"/></svg><span><b>ضمان استرداد</b> 7 أيام من الاستلام</span></div>
+    </div>
+
+    <div class="cols">
+      <aside class="filters">
+        <div class="fhead"><b>تصفية النتائج</b><span><span class="num" id="filterCount">0</span> نتيجة</span></div>
+
+        <div class="fsec">
+          <h4>الماركة</h4>
+          <div id="brandList"></div>
+        </div>
+
+        <div class="fsec">
+          <h4>سنة الصنع</h4>
+          <div class="row2">
+            <div class="inp">من <input id="yearFrom" type="number" min="1990" max="2027" placeholder="2015"></div>
+            <span class="dash">—</span>
+            <div class="inp">إلى <input id="yearTo" type="number" min="1990" max="2027" placeholder="2026"></div>
+          </div>
+        </div>
+
+        <div class="fsec">
+          <h4>السعر (ج.م)</h4>
+          <div class="row2">
+            <div class="inp">من <input id="priceFrom" type="number" min="0" step="10000" placeholder="200000"></div>
+            <span class="dash">—</span>
+            <div class="inp">إلى <input id="priceTo" type="number" min="0" step="10000" placeholder="3000000"></div>
+          </div>
+        </div>
+
+        <div class="fsec">
+          <h4>الكيلومترات</h4>
+          <div class="inp wide">أقل من <input id="kmMax" type="number" min="0" step="5000" placeholder="150000"></div>
+        </div>
+
+        <div class="fsec">
+          <h4>ناقل الحركة</h4>
+          <label class="opt"><input type="checkbox" name="gear" value="أوتوماتيك"><span class="c"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4"><path d="M5 13l4 4L19 7"/></svg></span>أوتوماتيك</label>
+          <label class="opt"><input type="checkbox" name="gear" value="مانيوال"><span class="c"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4"><path d="M5 13l4 4L19 7"/></svg></span>مانيوال</label>
+        </div>
+
+        <div class="fsec">
+          <h4>الوقود</h4>
+          <div id="fuelList"></div>
+        </div>
+
+        <div class="fsec">
+          <h4>المدينة</h4>
+          <div class="inp wide"><select id="citySel"><option value="">كل المدن</option></select></div>
+        </div>
+
+        <div class="fapply">
+          <button class="btn primary" id="applyBtn">عرض النتائج</button>
+          <button class="btn ghost" id="resetBtn">إعادة ضبط الفلاتر</button>
+        </div>
+      </aside>
+
+      <main>
+        <div class="grid" id="grid"></div>
+        <div id="emptyState" class="empty hidden">
+          <b>لا توجد سيارات مطابقة</b>
+          <span>جرّب تخفيف الفلاتر أو البحث بموديل تاني.</span>
+          <button class="btn ghost" id="resetBtn2">إعادة ضبط الفلاتر</button>
+        </div>
+        <div class="pager">
+          <span class="on num">1</span><span class="num">2</span><span class="num">3</span><span class="num">4</span><span>…</span><span class="num">68</span>
+          <span class="nav2">الصفحة التالية <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 6l-6 6 6 6"/></svg></span>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- ============ detail ============ -->
+  <div id="detailView" class="hidden"></div>
+
+</div></div>
+
+<!-- ============ add listing modal ============ -->
+<div class="modal hidden" id="addModal">
+  <div class="sheet">
+    <div class="sh"><b>أضف عربيتك للبيع</b><button type="button" id="closeModal" aria-label="إغلاق">&times;</button></div>
+    <form class="form" id="addForm" novalidate>
+      <div class="frow">
+        <div class="field2"><label for="fBrand">الماركة</label><input id="fBrand" name="brand" placeholder="مثال: تويوتا"><span class="err">اكتب الماركة</span></div>
+        <div class="field2"><label for="fModel">الموديل</label><input id="fModel" name="model" placeholder="مثال: كورولا"><span class="err">اكتب الموديل</span></div>
+      </div>
+      <div class="frow">
+        <div class="field2"><label for="fTrim">الفئة <em>(اختياري)</em></label><input id="fTrim" name="trim" placeholder="مثال: Comfort"></div>
+        <div class="field2"><label for="fYear">سنة الصنع</label><input id="fYear" name="year" type="number" min="1990" max="2027" placeholder="2021"><span class="err">سنة غير صحيحة</span></div>
+      </div>
+      <div class="frow">
+        <div class="field2"><label for="fPrice">السعر المطلوب (ج.م)</label><input id="fPrice" name="price" type="number" min="10000" step="5000" placeholder="850000"><span class="err">اكتب سعر صحيح</span></div>
+        <div class="field2"><label for="fKm">عدد الكيلومترات</label><input id="fKm" name="km" type="number" min="0" step="1000" placeholder="60000"><span class="err">اكتب عدد الكيلومترات</span></div>
+      </div>
+      <div class="frow">
+        <div class="field2"><label for="fGear">ناقل الحركة</label><select id="fGear" name="gear"><option>أوتوماتيك</option><option>مانيوال</option></select></div>
+        <div class="field2"><label for="fFuel">الوقود</label><select id="fFuel" name="fuel"><option>بنزين</option><option>ديزل</option><option>هايبرد</option><option>كهربائي</option></select></div>
+      </div>
+      <div class="frow">
+        <div class="field2"><label for="fCity">المدينة</label><select id="fCity" name="city"><option>القاهرة</option><option>الجيزة</option><option>الإسكندرية</option><option>المنصورة</option><option>طنطا</option><option>أسيوط</option><option>الغردقة</option></select></div>
+        <div class="field2"><label for="fPhone">رقم الموبايل</label><input id="fPhone" name="phone" inputmode="tel" placeholder="01012345678"><span class="err">رقم غير صحيح (8 إلى 15 رقم)</span></div>
+      </div>
+      <div class="frow">
+        <div class="field2 full"><label for="fDesc">وصف العربية <em>(اختياري)</em></label><textarea id="fDesc" name="desc" placeholder="حالتها، الصيانة، أي تفاصيل تهم المشتري…"></textarea></div>
+      </div>
+      <div class="frow">
+        <div class="field2 full">
+          <label>صورة العربية <em>(اختياري)</em></label>
+          <label class="filebox" for="fPhoto">
+            <img class="fprev" id="fPrev" alt="">
+            <span><b>اختار صورة من جهازك</b> — JPG أو PNG</span>
+            <input type="file" id="fPhoto" accept="image/*">
+          </label>
+        </div>
+      </div>
+      <div class="formactions">
+        <button type="submit" class="btn primary">نشر الإعلان</button>
+        <button type="button" class="btn ghost" id="cancelForm">إلغاء</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast hidden" id="toast"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 13l4 4L19 7"/></svg><span id="toastText"></span></div>
+
+<footer><div class="wrap">
+  <div>© 2026 أوتو إيجيبت ماركت — سوق السيارات الجديدة والمستعملة في مصر</div>
+  <div class="links"><a href="#">عن المنصة</a><a href="#">الفحص الفني</a><a href="#">التقسيط</a><a href="#">اتصل بنا</a><a href="#">الشروط والأحكام</a></div>
+</div></footer>
+
+<script src="app.js"></script>
+</body>
+</html>

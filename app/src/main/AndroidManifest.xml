@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <!--
+        No INTERNET permission on purpose: every page, font and photo is bundled
+        in assets/, so the app cannot and does not need to reach the network.
+    -->
+
     <application
         android:allowBackup="true"
         android:icon="@drawable/ic_launcher_car"
@@ -9,30 +14,16 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.UsedCarsMarketplace">
 
-        <!-- Main launcher screen: displays searchable list of used cars -->
         <activity
             android:name=".MainActivity"
-            android:exported="true">
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
-        <!-- Car details screen: shows full info and lets user dial seller -->
-        <activity
-            android:name=".CarDetailsActivity"
-            android:exported="false" />
-
-        <!-- Add car screen: form to publish a new used car listing -->
-        <activity
-            android:name=".AddCarActivity"
-            android:exported="false" />
-
-        <!-- About / Contact screen: app info, team members, contact details -->
-        <activity
-            android:name=".AboutActivity"
-            android:exported="false" />
 
     </application>
 
