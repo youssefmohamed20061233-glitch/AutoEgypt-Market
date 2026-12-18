@@ -6,8 +6,56 @@
         <item name="colorPrimaryVariant">@color/color_primary_dark</item>
         <item name="colorOnPrimary">@color/color_white</item>
         <item name="colorSecondary">@color/color_accent</item>
-        <item name="colorOnSecondary">@color/color_white</item>
-        <item name="android:statusBarColor">@color/color_primary_dark</item>
+        <item name="colorOnSecondary">@color/color_text_primary</item>
+        <item name="android:statusBarColor">@color/color_primary</item>
         <item name="android:windowBackground">@color/color_background</item>
+    </style>
+
+    <!-- Flat outlined button used for the card actions (اتصال / واتساب) -->
+    <style name="Widget.AutoEgypt.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/color_text_primary</item>
+        <item name="strokeColor">@color/color_line</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="backgroundTint">@color/color_white</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">6dp</item>
+        <item name="android:paddingEnd">6dp</item>
+        <item name="rippleColor">@color/color_line</item>
+    </style>
+
+    <style name="Widget.AutoEgypt.Button.OutlinedGreen" parent="Widget.AutoEgypt.Button.Outlined">
+        <item name="android:textColor">@color/color_whatsapp</item>
+        <item name="strokeColor">@color/color_whatsapp</item>
+    </style>
+
+    <!-- Primary action button (amber) -->
+    <style name="Widget.AutoEgypt.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/color_text_primary</item>
+        <item name="backgroundTint">@color/color_accent</item>
+        <item name="cornerRadius">10dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">50dp</item>
+    </style>
+
+    <!-- Flat button for the navy header -->
+    <style name="Widget.AutoEgypt.Button.Header" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textSize">12.5sp</item>
+        <item name="android:textColor">@color/color_white</item>
+        <item name="rippleColor">#33FFFFFF</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">32dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
     </style>
 </resources>

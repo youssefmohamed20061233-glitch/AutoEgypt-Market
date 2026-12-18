@@ -60,7 +60,7 @@ public class CarDetailsActivity extends AppCompatActivity {
 
         ivPhoto.setImageResource(car.getImageResId());
         tvTitle.setText(car.getFullName());
-        tvPrice.setText(car.getFormattedPrice());
+        tvPrice.setText(getString(R.string.price_format, car.getFormattedPrice()));
         tvBrand.setText(car.getBrand());
         tvModel.setText(car.getModel());
         tvYear.setText(String.valueOf(car.getYear()));

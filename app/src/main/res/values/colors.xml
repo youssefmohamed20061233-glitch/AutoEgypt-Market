@@ -1,16 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="color_primary">#1B4965</color>
-    <color name="color_primary_dark">#123347</color>
-    <color name="color_accent">#E67E22</color>
-    <color name="color_background">#F4F6F9</color>
+    <!-- Palette taken from the AutoEgypt web design -->
+    <color name="color_primary">#0C2A42</color>
+    <color name="color_primary_dark">#123B5B</color>
+    <color name="color_accent">#F2A81D</color>
+    <color name="color_accent_dark">#D99412</color>
+    <color name="color_background">#F4F6F8</color>
     <color name="color_surface">#FFFFFF</color>
-    <color name="color_card_border">#DCE3EA</color>
-    <color name="color_text_primary">#1C2833</color>
-    <color name="color_text_secondary">#5D6D7E</color>
-    <color name="color_price">#1E8449</color>
-    <color name="color_badge_bg">#EBF3F9</color>
+    <color name="color_line">#E3E8ED</color>
+    <color name="color_line_2">#EEF1F4</color>
+    <color name="color_text_primary">#16212C</color>
+    <color name="color_text_secondary">#3D4A57</color>
+    <color name="color_muted">#6B7887</color>
     <color name="color_white">#FFFFFF</color>
-    <color name="color_input_border">#CBD5E1</color>
-    <color name="color_secondary_btn">#E2E8F0</color>
+    <color name="color_green">#1B8F4B</color>
+    <color name="color_whatsapp">#1FA855</color>
+    <color name="color_red">#C0392B</color>
+    <color name="color_input_border">#D8DFE6</color>
+
+    <!-- names kept for the existing shape drawables -->
+    <color name="color_card_border">#E3E8ED</color>
+    <color name="color_badge_bg">#EEF3F7</color>
+    <color name="color_secondary_btn">#E3E8ED</color>
+    <color name="color_price">#0C2A42</color>
 </resources>

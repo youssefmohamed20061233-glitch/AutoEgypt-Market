@@ -1,75 +1,85 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AutoEgypt Market</string>
+    <string name="app_name">أوتو إيجيبت</string>
+    <string name="brand_en">AUTOEGYPT MARKET</string>
 
-    <!-- Main Screen -->
-    <string name="main_subtitle">Trusted Used Cars in Egypt</string>
-    <string name="btn_about">About</string>
-    <string name="hint_search_car">Search brand or model (e.g. Toyota)</string>
-    <string name="hint_max_price">Max price</string>
-    <string name="btn_filter">Filter</string>
-    <string name="btn_reset">Reset</string>
-    <string name="btn_sell_car">Sell Your Car</string>
-    <string name="empty_cars_message">No cars match your search criteria.</string>
-    <string name="year_format">Model %1$d</string>
+    <!-- Main screen -->
+    <string name="hint_search_car">ابحث عن ماركة أو موديل…</string>
+    <string name="hint_max_price">أقصى سعر</string>
+    <string name="btn_filter">تصفية</string>
+    <string name="btn_reset">مسح</string>
+    <string name="btn_sell_car">بيع سيارتك</string>
+    <string name="btn_about">عن التطبيق</string>
+    <string name="empty_cars_message">لا توجد سيارات مطابقة لبحثك.</string>
     <plurals name="results_count">
-        <item quantity="one">Showing %1$d car</item>
-        <item quantity="other">Showing %1$d cars</item>
+        <item quantity="zero">لا توجد نتائج</item>
+        <item quantity="one">عرض سيارة واحدة</item>
+        <item quantity="two">عرض سيارتين</item>
+        <item quantity="few">عرض %1$d سيارات</item>
+        <item quantity="many">عرض %1$d سيارة</item>
+        <item quantity="other">عرض %1$d سيارة</item>
     </plurals>
 
-    <!-- Car Details Screen -->
-    <string name="details_title">Car Details</string>
-    <string name="btn_back">Back</string>
-    <string name="label_brand">Brand</string>
-    <string name="label_model">Model</string>
-    <string name="label_year">Year</string>
-    <string name="label_description">Description</string>
-    <string name="label_seller_info">Seller Information</string>
-    <string name="detail_seller_name_format">Seller: %1$s</string>
-    <string name="detail_seller_phone_format">Phone: %1$s</string>
-    <string name="btn_contact_seller">Contact Seller</string>
-    <string name="dialog_call_title">Contact Seller</string>
-    <string name="dialog_call_message">Do you want to open the phone dialer to call %1$s (%2$s)?</string>
-    <string name="dialog_call_confirm">Call Now</string>
-    <string name="dialog_cancel">Cancel</string>
-    <string name="toast_no_car_data">Could not load car details.</string>
-    <string name="toast_no_dialer">No phone dialer app found on this device.</string>
+    <!-- Car card and price -->
+    <string name="year_format">موديل %1$d</string>
+    <string name="price_format">%1$s ج.م</string>
+    <string name="km_format">%1$s كم</string>
+    <string name="specs_join">%1$s</string>
+    <string name="btn_call">اتصال</string>
+    <string name="btn_whatsapp">واتساب</string>
+    <string name="toast_whatsapp_soon">واتساب غير متاح في هذه النسخة.</string>
 
-    <!-- Add Car Screen -->
-    <string name="add_car_title">Sell Your Car</string>
-    <string name="add_car_subtitle">Fill in your car details to publish a listing</string>
-    <string name="checkbox_agree">I agree to share my contact details with buyers</string>
-    <string name="btn_submit_car">Publish Listing</string>
+    <!-- Car details screen -->
+    <string name="details_title">تفاصيل السيارة</string>
+    <string name="btn_back">رجوع</string>
+    <string name="label_brand">الماركة</string>
+    <string name="label_model">الموديل</string>
+    <string name="label_year">سنة الصنع</string>
+    <string name="label_description">الوصف</string>
+    <string name="label_seller_info">بيانات البائع</string>
+    <string name="detail_seller_name_format">البائع: %1$s</string>
+    <string name="detail_seller_phone_format">الهاتف: %1$s</string>
+    <string name="btn_contact_seller">اتصال بالبائع</string>
+    <string name="dialog_call_title">الاتصال بالبائع</string>
+    <string name="dialog_call_message">هل تريد فتح لوحة الاتصال لطلب %1$s (%2$s)؟</string>
+    <string name="dialog_call_confirm">اتصال</string>
+    <string name="dialog_cancel">إلغاء</string>
+    <string name="toast_no_car_data">تعذر تحميل بيانات السيارة.</string>
+    <string name="toast_no_dialer">لا يوجد تطبيق اتصال على هذا الجهاز.</string>
 
-    <!-- Field labels for the Sell Your Car form -->
-    <string name="label_field_brand">Brand (e.g. Toyota)</string>
-    <string name="label_field_model">Model (e.g. Corolla)</string>
-    <string name="label_field_year">Manufacturing year (e.g. 2020)</string>
-    <string name="label_field_price">Asking price in EGP (e.g. 850000)</string>
-    <string name="label_field_description">Description (mileage, condition, city)</string>
-    <string name="label_field_seller_name">Your name (e.g. Ahmed Hassan)</string>
-    <string name="label_field_seller_phone">Phone number (e.g. 01012345678)</string>
+    <!-- Sell your car screen -->
+    <string name="add_car_title">بيع سيارتك</string>
+    <string name="add_car_subtitle">املأ بيانات سيارتك لنشر الإعلان</string>
+    <string name="label_field_brand">الماركة (مثال: تويوتا)</string>
+    <string name="label_field_model">الموديل (مثال: كورولا)</string>
+    <string name="label_field_year">سنة الصنع (مثال: 2020)</string>
+    <string name="label_field_price">السعر المطلوب بالجنيه (مثال: 850000)</string>
+    <string name="label_field_description">الوصف (الكيلومترات، الحالة، المدينة)</string>
+    <string name="label_field_seller_name">اسمك (مثال: أحمد حسن)</string>
+    <string name="label_field_seller_phone">رقم الهاتف (مثال: 01012345678)</string>
+    <string name="checkbox_agree">أوافق على مشاركة بيانات الاتصال مع المشترين</string>
+    <string name="btn_submit_car">نشر الإعلان</string>
 
-    <!-- Validation Messages -->
-    <string name="error_required">This field is required</string>
-    <string name="error_invalid_year">Enter a valid year (1950 - %1$d)</string>
-    <string name="error_invalid_price">Enter a valid price greater than 0</string>
-    <string name="error_invalid_phone">Enter a valid phone number (8-15 digits)</string>
-    <string name="toast_fix_errors">Please fix the highlighted errors first</string>
-    <string name="toast_agree_terms">Please agree to share your contact details</string>
-    <string name="dialog_submit_title">Confirm Listing</string>
-    <string name="dialog_submit_message">Publish %1$s %2$s (%3$d) for %4$s?</string>
-    <string name="dialog_submit_confirm">Publish</string>
-    <string name="toast_car_added">Your car listing has been added!</string>
-    <string name="toast_listing_published">Listing published. Filters cleared.</string>
+    <!-- Validation -->
+    <string name="error_required">هذا الحقل مطلوب</string>
+    <string name="error_invalid_year">أدخل سنة صحيحة (1950 - %1$d)</string>
+    <string name="error_invalid_price">أدخل سعرًا أكبر من صفر</string>
+    <string name="error_invalid_phone">أدخل رقم هاتف صحيح (8-15 رقمًا)</string>
+    <string name="toast_fix_errors">صحّح الحقول المعلّمة أولًا</string>
+    <string name="toast_agree_terms">يجب الموافقة على مشاركة بيانات الاتصال</string>
+    <string name="dialog_submit_title">تأكيد النشر</string>
+    <string name="dialog_submit_message">نشر %1$s %2$s (%3$d) بسعر %4$s؟</string>
+    <string name="dialog_submit_confirm">نشر</string>
+    <string name="toast_car_added">تم إضافة إعلانك!</string>
+    <string name="toast_listing_published">تم نشر الإعلان ومسح الفلاتر.</string>
 
-    <!-- About Screen -->
-    <string name="about_title">About AutoEgypt Market</string>
-    <string name="about_version">Version 1.0 • University Course Project</string>
-    <string name="about_description_title">About the App</string>
-    <string name="about_description_body">AutoEgypt Market is a beginner-friendly Android marketplace app built in Java with XML layouts. Users can browse used cars in Egypt, search and filter listings by brand, model, or budget, view full car details, contact sellers via the phone dialer, and publish their own cars for sale.</string>
-    <string name="about_team_title">Project Team</string>
-    <string name="about_team_body">• Student 1 — MainActivity &amp; RecyclerView Adapter\n• Student 2 — CarDetailsActivity &amp; Dialer Intent\n• Student 3 — AddCarActivity &amp; Form Validation\n• Student 4 — XML Layouts, Drawables &amp; About Screen</string>
-    <string name="about_contact_title">Course &amp; Contact Info</string>
-    <string name="about_contact_body">Course: Mobile Application Development\nEmail: support@autoegypt-demo.edu.eg\nLocation: Cairo, Egypt</string>
+    <!-- About screen -->
+    <string name="about_title">عن أوتو إيجيبت</string>
+    <string name="about_version">الإصدار 1.0 • مشروع مادة جامعية</string>
+    <string name="about_description_title">عن التطبيق</string>
+    <string name="about_description_body">أوتو إيجيبت ماركت تطبيق سوق سيارات مستعملة في مصر، مبني بـ Java وتخطيطات XML. تستطيع تصفح السيارات، والبحث والتصفية بالموديل أو أقصى سعر، ومشاهدة تفاصيل كل سيارة، والتواصل مع البائع، ونشر سيارتك للبيع.</string>
+    <string name="about_team_title">فريق المشروع</string>
+    <string name="about_team_body">الطالب ١ — شاشة القائمة و RecyclerView\nالطالب ٢ — شاشة التفاصيل والاتصال\nالطالب ٣ — شاشة إضافة سيارة والتحقق من البيانات\nالطالب ٤ — التخطيطات والرسومات وشاشة عن التطبيق</string>
+    <string name="about_contact_title">المادة وبيانات التواصل</string>
+    <string name="about_contact_body">المادة: تطوير تطبيقات الموبايل\nالبريد: support@autoegypt-demo.edu.eg\nالموقع: القاهرة، مصر</string>
 </resources>

@@ -172,7 +172,8 @@ public class AddCarActivity extends AppCompatActivity {
         new AlertDialog.Builder(this)
                 .setTitle(R.string.dialog_submit_title)
                 .setMessage(getString(R.string.dialog_submit_message,
-                        newCar.getBrand(), newCar.getModel(), newCar.getYear(), newCar.getFormattedPrice()))
+                        newCar.getBrand(), newCar.getModel(), newCar.getYear(),
+                        getString(R.string.price_format, newCar.getFormattedPrice())))
                 .setPositiveButton(R.string.dialog_submit_confirm, new DialogInterface.OnClickListener() {
                     @Override
                     public void onClick(DialogInterface dialog, int which) {

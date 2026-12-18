@@ -52,10 +52,11 @@ public class CarData {
                 "Corolla",
                 2020,
                 880000,
-                "First owner, automatic transmission, 62,000 km. Regularly serviced at Toyota Egypt with full history, clean interior, and cold AC.",
+                "مالك أول، أوتوماتيك، 62,000 كم. صيانة دورية في تويوتا مصر مع سجل كامل، صالون نظيف وتكييف بارد.",
                 R.drawable.car_toyota_corolla,
-                "Ahmed Hassan",
-                "01012345678"
+                "أحمد حسن",
+                "01012345678",
+                62000, "أوتوماتيك", "بنزين"
         ));
 
         sampleCars.add(new Car(
@@ -63,10 +64,11 @@ public class CarData {
                 "Tucson",
                 2021,
                 1450000,
-                "Top-line SUV with panoramic sunroof, 48,000 km, original factory paint, rear camera, and cruise control. Located in Nasr City.",
+                "أعلى فئة SUV بفتحة سقف بانوراما، 48,000 كم، دهان المصنع بالكامل، كاميرا خلفية ومثبت سرعة. في مدينة نصر.",
                 R.drawable.car_hyundai_tucson,
-                "Mohamed Adel",
-                "01123456789"
+                "محمد عادل",
+                "01123456789",
+                48000, "أوتوماتيك", "بنزين"
         ));
 
         sampleCars.add(new Car(
@@ -74,10 +76,11 @@ public class CarData {
                 "320i",
                 2019,
                 1950000,
-                "Luxury sedan in excellent mechanical condition, 55,000 km, leather seats, iDrive navigation, and recent tire replacement.",
+                "سيدان فاخرة بحالة ميكانيكية ممتازة، 55,000 كم، فرش جلد، ملاحة iDrive، وإطارات جديدة.",
                 R.drawable.car_bmw_320i,
-                "Karim Mansour",
-                "01234567890"
+                "كريم منصور",
+                "01234567890",
+                55000, "أوتوماتيك", "بنزين"
         ));
 
         sampleCars.add(new Car(
@@ -85,10 +88,11 @@ public class CarData {
                 "Cerato",
                 2018,
                 720000,
-                "Well-maintained family sedan, 78,000 km, alloy wheels, Bluetooth audio, parking sensors, and valid license for 2 years.",
+                "سيدان عائلية بصيانة منتظمة، 78,000 كم، جنوط أسبور، بلوتوث، حساسات ركن، ورخصة سارية سنتين.",
                 R.drawable.car_kia_cerato,
-                "Sara El-Sayed",
-                "01098765432"
+                "سارة السيد",
+                "01098765432",
+                78000, "أوتوماتيك", "بنزين"
         ));
 
         sampleCars.add(new Car(
@@ -96,10 +100,11 @@ public class CarData {
                 "Sunny",
                 2022,
                 640000,
-                "Fuel-efficient daily commuter, 35,000 km, Super Saloon trim, dual airbags, ABS, and spotless exterior.",
+                "سيارة يومية اقتصادية في البنزين، 35,000 كم، فئة سوبر صالون، إيرباج مزدوج و ABS، وبودي نظيف تمامًا.",
                 R.drawable.car_nissan_sunny,
-                "Mostafa Ibrahim",
-                "01554321098"
+                "مصطفى إبراهيم",
+                "01554321098",
+                35000, "أوتوماتيك", "بنزين"
         ));
 
         sampleCars.add(new Car(
@@ -107,10 +112,11 @@ public class CarData {
                 "Optra",
                 2008,
                 320000,
-                "Well-kept 1.6 sedan, 168,000 km, automatic gearbox, cold AC and full service history. Cheap to maintain and ready for inspection.",
+                "سيدان 1.6 بحالة جيدة، 168,000 كم، أوتوماتيك، تكييف بارد وسجل صيانة كامل. قطع غيار رخيصة وجاهزة للفحص.",
                 R.drawable.car_chevrolet_optra,
-                "Youssef Tarek",
-                "01187654321"
+                "يوسف طارق",
+                "01187654321",
+                168000, "أوتوماتيك", "بنزين"
         ));
 
         sampleCars.add(new Car(
@@ -118,10 +124,11 @@ public class CarData {
                 "C180",
                 2020,
                 2450000,
-                "AMG exterior package, 42,000 km, digital cockpit, ambient lighting, and authorized dealer service records.",
+                "باكدج AMG خارجي، 42,000 كم، شاشة رقمية، إضاءة محيطية، وسجل صيانة من الوكيل.",
                 R.drawable.car_mercedes_c180,
-                "Hany Nabil",
-                "01022334455"
+                "هاني نبيل",
+                "01022334455",
+                42000, "أوتوماتيك", "بنزين"
         ));
 
         sampleCars.add(new Car(
@@ -129,10 +136,11 @@ public class CarData {
                 "Tipo",
                 2021,
                 690000,
-                "Spacious sedan with large trunk, 44,000 km, touchscreen display, 6 airbags, and very clean interior.",
+                "سيدان واسعة بصندوق كبير، 44,000 كم، شاشة لمس، 6 إيرباج، وصالون نظيف جدًا.",
                 R.drawable.car_fiat_tipo,
-                "Nourhan Samy",
-                "01299887766"
+                "نورهان سامي",
+                "01299887766",
+                44000, "أوتوماتيك", "بنزين"
         ));
 
         sampleCars.add(new Car(
@@ -140,10 +148,11 @@ public class CarData {
                 "Octavia",
                 2019,
                 1150000,
-                "A7 Ambition trim, 68,000 km, turbo engine with great highway stability, DSG gearbox, and recent full service.",
+                "فئة A7 Ambition، 68,000 كم، محرك تربو بثبات عالي على الطريق السريع، فتيس DSG، وصيانة كاملة حديثة.",
                 R.drawable.car_skoda_octavia,
-                "Omar Fathy",
-                "01144556677"
+                "عمر فتحي",
+                "01144556677",
+                68000, "أوتوماتيك", "بنزين"
         ));
 
         sampleCars.add(new Car(
@@ -151,10 +160,11 @@ public class CarData {
                 "Megane",
                 2020,
                 820000,
-                "Dynamic Plus trim, 59,000 km, push-button start, LED headlights, dual-zone climate control, and clean paint.",
+                "فئة Dynamic Plus، 59,000 كم، تشغيل بزرار، إضاءة LED، تكييف مزدوج المناطق، ودهان نظيف.",
                 R.drawable.car_renault_megane,
-                "Tamer Mahmoud",
-                "01066778899"
+                "تامر محمود",
+                "01066778899",
+                59000, "أوتوماتيك", "بنزين"
         ));
     }
 
@@ -277,7 +287,10 @@ public class CarData {
                         object.optString("description", ""),
                         getDrawableForBrand(brand),
                         object.optString("sellerName", ""),
-                        object.optString("sellerPhone", "")
+                        object.optString("sellerPhone", ""),
+                        object.optInt("mileageKm", 0),
+                        object.optString("gearbox", ""),
+                        object.optString("fuel", "")
                 ));
             }
         } catch (JSONException e) {
@@ -302,6 +315,9 @@ public class CarData {
                 object.put("description", car.getDescription());
                 object.put("sellerName", car.getSellerName());
                 object.put("sellerPhone", car.getSellerPhone());
+                object.put("mileageKm", car.getMileageKm());
+                object.put("gearbox", car.getGearbox());
+                object.put("fuel", car.getFuel());
                 array.put(object);
             }
         } catch (JSONException e) {

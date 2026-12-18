@@ -4,30 +4,27 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/color_background"
+    android:layoutDirection="rtl"
     android:orientation="vertical">
 
-    <!-- Header Bar with Back Button -->
+    <!-- Navy header with back -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@color/color_primary"
         android:gravity="center_vertical"
         android:orientation="horizontal"
-        android:paddingStart="12dp"
-        android:paddingTop="12dp"
+        android:paddingStart="8dp"
+        android:paddingTop="10dp"
         android:paddingEnd="16dp"
-        android:paddingBottom="12dp">
+        android:paddingBottom="10dp">
 
         <Button
             android:id="@+id/btnBackAbout"
+            style="@style/Widget.AutoEgypt.Button.Header"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:minHeight="38dp"
-            android:text="@string/btn_back"
-            android:textColor="@color/color_primary"
-            android:textSize="13sp"
-            app:backgroundTint="@color/color_white"
-            app:cornerRadius="18dp" />
+            android:text="@string/btn_back" />
 
         <TextView
             android:layout_width="0dp"
@@ -82,7 +79,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
                     android:text="@string/about_version"
-                    android:textColor="@color/color_text_secondary"
+                    android:textColor="@color/color_muted"
                     android:textSize="13sp" />
             </LinearLayout>
 

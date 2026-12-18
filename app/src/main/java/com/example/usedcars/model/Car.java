@@ -20,9 +20,19 @@ public class Car implements Serializable {
     private int imageResId;
     private String sellerName;
     private String sellerPhone;
+    private int mileageKm;
+    private String gearbox;
+    private String fuel;
 
     public Car(String brand, String model, int year, double price,
                String description, int imageResId, String sellerName, String sellerPhone) {
+        this(brand, model, year, price, description, imageResId, sellerName, sellerPhone,
+                0, "", "");
+    }
+
+    public Car(String brand, String model, int year, double price,
+               String description, int imageResId, String sellerName, String sellerPhone,
+               int mileageKm, String gearbox, String fuel) {
         this.brand = brand;
         this.model = model;
         this.year = year;
@@ -31,6 +41,9 @@ public class Car implements Serializable {
         this.imageResId = imageResId;
         this.sellerName = sellerName;
         this.sellerPhone = sellerPhone;
+        this.mileageKm = mileageKm;
+        this.gearbox = gearbox == null ? "" : gearbox;
+        this.fuel = fuel == null ? "" : fuel;
     }
 
     public String getBrand() {
@@ -65,6 +78,18 @@ public class Car implements Serializable {
         return sellerPhone;
     }
 
+    public int getMileageKm() {
+        return mileageKm;
+    }
+
+    public String getGearbox() {
+        return gearbox;
+    }
+
+    public String getFuel() {
+        return fuel;
+    }
+
     /**
      * Combines brand and model into a single display title (e.g., "Toyota Corolla").
      */
@@ -73,11 +98,21 @@ public class Car implements Serializable {
     }
 
     /**
-     * Formats the price with comma separators and EGP currency suffix (e.g., "880,000 EGP").
+     * Formats the price with comma separators, without the currency
+     * (the currency suffix comes from R.string.price_format).
      */
     public String getFormattedPrice() {
         NumberFormat formatter = NumberFormat.getNumberInstance(Locale.US);
         formatter.setMaximumFractionDigits(0);
-        return formatter.format(price) + " EGP";
+        return formatter.format(price);
+    }
+
+    /**
+     * Formats the mileage with comma separators (e.g. "16,000").
+     */
+    public String getFormattedMileage() {
+        NumberFormat formatter = NumberFormat.getNumberInstance(Locale.US);
+        formatter.setMaximumFractionDigits(0);
+        return formatter.format(mileageKm);
     }
 }

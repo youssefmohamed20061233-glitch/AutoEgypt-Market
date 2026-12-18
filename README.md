@@ -4,27 +4,40 @@ A beginner-friendly **Android Studio (Java + XML)** project built for a universi
 
 ---
 
+## Design and Language
+
+The app is an Arabic (RTL) interface styled after the AutoEgypt web page:
+
+- Every layout sets `android:layoutDirection="rtl"`, and all labels, buttons, toasts and dialogs are Arabic strings in `strings.xml`.
+- Colours follow the web page: navy header (`#0C2A42`), amber accent (`#F2A81D`), light grey page background and white cards.
+- The navy header carries the أوتو إيجيبت / AUTOEGYPT MARKET lockup, with the search row inside it.
+- Car cards follow the web layout: 16:10 photo, bold model name, grey specs line (mileage · gearbox · fuel), price, divider, then two flat outlined buttons (**اتصال** / **واتساب**). The واتساب button shows a "coming soon" toast, because no WhatsApp number is stored in the data model.
+- Brand and model names stay in Latin script so the search field keeps matching what a buyer types; descriptions, seller names and all interface copy are Arabic.
+- Prices are formatted through the `price_format` string (`%1$s ج.م`) and the results count through a plurals resource, so Arabic plural forms are correct.
+
+---
+
 ## Screens Overview
 
 1. **MainActivity (`activity_main.xml`) — Car List**
    - Displays a scrollable `RecyclerView` (`LinearLayoutManager`) of car cards (`item_car.xml`) showing each car's vector photo, brand + model, model year, and price in EGP.
-   - Includes a search `EditText`, an optional max-price `EditText`, and **Filter** / **Reset** buttons.
-   - **Sell Your Car** button navigates to `AddCarActivity`.
-   - **About** button in the top header navigates to `AboutActivity`.
+   - Includes a search `EditText`, an optional max-price `EditText`, and **تصفية** / **مسح** buttons.
+   - **بيع سيارتك** button navigates to `AddCarActivity`.
+   - **عن التطبيق** button in the top header navigates to `AboutActivity`.
    - Tapping any car card navigates to `CarDetailsActivity` and passes the selected `Car` object via `Intent` extras.
 
 2. **CarDetailsActivity (`activity_car_details.xml`) — Car Details**
    - Receives the `Car` object (`Serializable`) from `MainActivity`.
-   - Displays the large car image, brand, model, year, price, description, seller name, and seller phone number.
-   - **Contact Seller** button shows an `AlertDialog` confirmation before launching the system phone dialer (`Intent.ACTION_DIAL`).
+   - Displays the large car image, brand and model, price, then the spec table (brand, model, year), the Arabic description, and the seller's name and phone.
+   - **اتصال بالبائع** button shows an `AlertDialog` confirmation before launching the system phone dialer (`Intent.ACTION_DIAL`).
 
 3. **AddCarActivity (`activity_add_car.xml`) — Sell Your Car**
-   - Scrollable (`ScrollView`) listing form: brand, model, year, price, description, seller name, seller phone, and a `CheckBox` (*"I agree to share my contact details with buyers"*).
+   - Scrollable (`ScrollView`) listing form: brand, model, year, price, description, seller name, seller phone, and a `CheckBox` (*أوافق على مشاركة بياناتي مع المشترين*).
    - Validates non-empty required fields, valid year range (`1950–2027`), positive price (`> 0`), phone length, and checkbox agreement using `EditText.setError(...)` and `Toast` messages.
    - Shows a confirmation `AlertDialog`, then saves the listing through `CarData` and returns to `MainActivity`, which clears the filters so the new car is visible, and refreshes in `onResume()`.
 
 4. **AboutActivity (`activity_about.xml`) — About & Contact**
-   - Shows app overview, version/course label, placeholder team member roles, and contact information.
+   - Shows app overview, version/course label, placeholder team member roles (**الطالب ١–٤**, to be replaced with the real names), and contact information.
 
 ---
 

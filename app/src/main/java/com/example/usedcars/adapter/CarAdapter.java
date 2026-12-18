@@ -1,10 +1,17 @@
 package com.example.usedcars.adapter;
 
+import android.content.ActivityNotFoundException;
+import android.content.Context;
+import android.content.Intent;
+import android.net.Uri;
+import android.text.TextUtils;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Button;
 import android.widget.ImageView;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
@@ -16,7 +23,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * RecyclerView Adapter that binds Car objects to item_car.xml cards.
+ * RecyclerView Adapter that binds Car objects to the card layout (item_car.xml):
+ * photo on top, model line, a small specs line, the price, then the call and
+ * WhatsApp actions.
  */
 public class CarAdapter extends RecyclerView.Adapter<CarAdapter.CarViewHolder> {
 
@@ -46,7 +55,7 @@ public class CarAdapter extends RecyclerView.Adapter<CarAdapter.CarViewHolder> {
     @NonNull
     @Override
     public CarViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        // Inflate the XML layout for a single car row
+        // Inflate the XML layout for a single car card
         View view = LayoutInflater.from(parent.getContext())
                 .inflate(R.layout.item_car, parent, false);
         return new CarViewHolder(view);
@@ -54,15 +63,37 @@ public class CarAdapter extends RecyclerView.Adapter<CarAdapter.CarViewHolder> {
 
     @Override
     public void onBindViewHolder(@NonNull CarViewHolder holder, int position) {
-        Car car = carList.get(position);
+        final Car car = carList.get(position);
+        final Context context = holder.itemView.getContext();
 
-        // Populate views with the current car's data
         holder.ivCarPhoto.setImageResource(car.getImageResId());
         holder.tvCarTitle.setText(car.getFullName());
-        holder.tvCarYear.setText(holder.itemView.getContext().getString(R.string.year_format, car.getYear()));
-        holder.tvCarPrice.setText(car.getFormattedPrice());
+        holder.tvCarSpecs.setText(buildSpecsLine(context, car));
+        holder.tvCarPrice.setText(context.getString(R.string.price_format, car.getFormattedPrice()));
 
-        // Forward row clicks to the listener (opens CarDetailsActivity)
+        // Card action: call the seller through the system dialer
+        holder.btnCall.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent dialIntent = new Intent(Intent.ACTION_DIAL);
+                dialIntent.setData(Uri.parse("tel:" + car.getSellerPhone()));
+                try {
+                    context.startActivity(dialIntent);
+                } catch (ActivityNotFoundException e) {
+                    Toast.makeText(context, R.string.toast_no_dialer, Toast.LENGTH_SHORT).show();
+                }
+            }
+        });
+
+        // Card action: WhatsApp is not wired up in this version
+        holder.btnWhatsApp.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Toast.makeText(context, R.string.toast_whatsapp_soon, Toast.LENGTH_SHORT).show();
+            }
+        });
+
+        // Forward card clicks to the listener (opens CarDetailsActivity)
         holder.itemView.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -71,6 +102,27 @@ public class CarAdapter extends RecyclerView.Adapter<CarAdapter.CarViewHolder> {
                 }
             }
         });
+    }
+
+    /**
+     * Builds the small grey line under the model: mileage · gearbox · fuel,
+     * falling back to the model year when a listing has no specs.
+     */
+    private static String buildSpecsLine(Context context, Car car) {
+        List<String> parts = new ArrayList<>();
+        if (car.getMileageKm() > 0) {
+            parts.add(context.getString(R.string.km_format, car.getFormattedMileage()));
+        }
+        if (!TextUtils.isEmpty(car.getGearbox())) {
+            parts.add(car.getGearbox());
+        }
+        if (!TextUtils.isEmpty(car.getFuel())) {
+            parts.add(car.getFuel());
+        }
+        if (parts.isEmpty()) {
+            parts.add(context.getString(R.string.year_format, car.getYear()));
+        }
+        return TextUtils.join(" · ", parts);
     }
 
     @Override
@@ -84,15 +136,19 @@ public class CarAdapter extends RecyclerView.Adapter<CarAdapter.CarViewHolder> {
     static class CarViewHolder extends RecyclerView.ViewHolder {
         final ImageView ivCarPhoto;
         final TextView tvCarTitle;
-        final TextView tvCarYear;
+        final TextView tvCarSpecs;
         final TextView tvCarPrice;
+        final Button btnCall;
+        final Button btnWhatsApp;
 
         CarViewHolder(@NonNull View itemView) {
             super(itemView);
             ivCarPhoto = itemView.findViewById(R.id.ivCarPhoto);
             tvCarTitle = itemView.findViewById(R.id.tvCarTitle);
-            tvCarYear = itemView.findViewById(R.id.tvCarYear);
+            tvCarSpecs = itemView.findViewById(R.id.tvCarSpecs);
             tvCarPrice = itemView.findViewById(R.id.tvCarPrice);
+            btnCall = itemView.findViewById(R.id.btnCardCall);
+            btnWhatsApp = itemView.findViewById(R.id.btnCardWhatsApp);
         }
     }
 }
