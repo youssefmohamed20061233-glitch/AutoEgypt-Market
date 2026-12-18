@@ -68,6 +68,9 @@ public class MainActivity extends AppCompatActivity implements CarAdapter.OnCarC
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
+        // Load the saved listings once, before the list is first built
+        CarData.init(this);
+
         // Bind UI views from activity_main.xml
         etSearch = findViewById(R.id.etSearch);
         etMaxPrice = findViewById(R.id.etMaxPrice);

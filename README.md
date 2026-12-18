@@ -1,6 +1,6 @@
 # AutoEgypt Market — Used Cars Marketplace App
 
-A beginner-friendly **Android Studio (Java + XML)** project built for a university Mobile Application Development course. Users can browse sample used cars in Egypt (priced in EGP), search and filter listings by brand/model or maximum budget, inspect full vehicle details, contact sellers through the Android dialer, and publish new used car listings stored in memory.
+A beginner-friendly **Android Studio (Java + XML)** project built for a university Mobile Application Development course. Users can browse sample used cars in Egypt (priced in EGP), search and filter listings by brand/model or maximum budget, inspect full vehicle details, contact sellers through the Android dialer, and publish new used car listings that are saved on the device and reloaded the next time the app starts.
 
 ---
 
@@ -21,7 +21,7 @@ A beginner-friendly **Android Studio (Java + XML)** project built for a universi
 3. **AddCarActivity (`activity_add_car.xml`) — Sell Your Car**
    - Scrollable (`ScrollView`) listing form: brand, model, year, price, description, seller name, seller phone, and a `CheckBox` (*"I agree to share my contact details with buyers"*).
    - Validates non-empty required fields, valid year range (`1950–2027`), positive price (`> 0`), phone length, and checkbox agreement using `EditText.setError(...)` and `Toast` messages.
-   - Shows a confirmation `AlertDialog`, then adds the car to the in-memory `CarData` list and returns to `MainActivity`, which refreshes in `onResume()`.
+   - Shows a confirmation `AlertDialog`, then saves the listing through `CarData` and returns to `MainActivity`, which clears the filters so the new car is visible, and refreshes in `onResume()`.
 
 4. **AboutActivity (`activity_about.xml`) — About & Contact**
    - Shows app overview, version/course label, placeholder team member roles, and contact information.
@@ -41,7 +41,7 @@ A beginner-friendly **Android Studio (Java + XML)** project built for a universi
 | **Implicit `Intent` (`Intent.ACTION_DIAL`)** | Launching the phone dialer in `CarDetailsActivity` |
 | **`AlertDialog` & `Toast`** | Call confirmation in `CarDetailsActivity`; form validation & publish confirmation in `AddCarActivity` |
 | **Input Validation & `CheckBox`** | `AddCarActivity.validateAndSubmit()` (`setError`, numeric parsing, `isChecked()`) |
-| **In-Memory Data Source (Singleton/Static List)** | `CarData.java` (10 sample Egyptian market cars + `addCar()` method) |
+| **Local Persistence (`filesDir` + `org.json`)** | `CarData.java` — 10 sample Egyptian market cars, plus the user's own listings written to `listings.json` in internal storage and reloaded on startup |
 
 ---
 

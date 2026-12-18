@@ -176,7 +176,7 @@ public class AddCarActivity extends AppCompatActivity {
                 .setPositiveButton(R.string.dialog_submit_confirm, new DialogInterface.OnClickListener() {
                     @Override
                     public void onClick(DialogInterface dialog, int which) {
-                        CarData.addCar(newCar);
+                        CarData.addCar(AddCarActivity.this, newCar);
                         Toast.makeText(AddCarActivity.this, R.string.toast_car_added, Toast.LENGTH_SHORT).show();
                         // Tell MainActivity a listing was published so it can clear the filters
                         setResult(RESULT_OK);
