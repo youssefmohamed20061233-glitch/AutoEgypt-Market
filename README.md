@@ -37,7 +37,7 @@ The app is an Arabic (RTL) interface styled after the AutoEgypt web page:
    - Shows a confirmation `AlertDialog`, then saves the listing through `CarData` and returns to `MainActivity`, which clears the filters so the new car is visible, and refreshes in `onResume()`.
 
 4. **AboutActivity (`activity_about.xml`) — About & Contact**
-   - Shows app overview, version/course label, placeholder team member roles (**الطالب ١–٤**, to be replaced with the real names), and contact information.
+   - Shows app overview, version/course label, the three project team members with their university IDs and screen responsibilities, and the course contact block.
 
 ---
 

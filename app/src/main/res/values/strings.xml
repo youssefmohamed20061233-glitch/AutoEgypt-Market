@@ -79,7 +79,7 @@
     <string name="about_description_title">عن التطبيق</string>
     <string name="about_description_body">أوتو إيجيبت ماركت تطبيق سوق سيارات مستعملة في مصر، مبني بـ Java وتخطيطات XML. تستطيع تصفح السيارات، والبحث والتصفية بالموديل أو أقصى سعر، ومشاهدة تفاصيل كل سيارة، والتواصل مع البائع، ونشر سيارتك للبيع.</string>
     <string name="about_team_title">فريق المشروع</string>
-    <string name="about_team_body">الطالب ١ — شاشة القائمة و RecyclerView\nالطالب ٢ — شاشة التفاصيل والاتصال\nالطالب ٣ — شاشة إضافة سيارة والتحقق من البيانات\nالطالب ٤ — التخطيطات والرسومات وشاشة عن التطبيق</string>
+    <string name="about_team_body">محمد محمد محمد سيد — 202420370\nشاشة القائمة و RecyclerView\n\nچون وجيه صابر — 202420029\nشاشة التفاصيل والاتصال\n\nكيرلس ميشيل إسحق — 202420031\nشاشة إضافة سيارة والتحقق من البيانات</string>
     <string name="about_contact_title">المادة وبيانات التواصل</string>
-    <string name="about_contact_body">المادة: تطوير تطبيقات الموبايل\nالبريد: support@autoegypt-demo.edu.eg\nالموقع: القاهرة، مصر</string>
+    <string name="about_contact_body">المادة: تطوير تطبيقات الموبايل\nالبريد: yousefmohamed192123@gmail.com\nالموقع: القاهرة، مصر</string>
 </resources>
