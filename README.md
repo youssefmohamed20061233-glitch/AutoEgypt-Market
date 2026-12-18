@@ -28,6 +28,21 @@ A beginner-friendly **Android Studio (Java + XML)** project built for a universi
 
 ---
 
+## Screenshots
+
+`screenshots/` holds five phone-resolution screens: the car list, the details
+screen, the Sell Your Car form, the About screen, and the form showing the
+validation errors.
+
+## Photos and Credits
+
+The ten sample listings show photographs of those exact models, bundled in
+`app/src/main/res/drawable-nodpi/` at 800 px wide so the app needs no internet.
+Every photo comes from Wikimedia Commons under a free licence, and `CREDITS.txt`
+lists the author, licence and source page for each one. A listing with no photo
+(for example a car from a brand the app has no picture for) falls back to the
+original vector illustration in `res/drawable/ic_car_default.xml`.
+
 ## Course Concepts Used & Where
 
 | Course Concept | Where Used |
@@ -36,6 +51,7 @@ A beginner-friendly **Android Studio (Java + XML)** project built for a universi
 | **XML Layouts (`LinearLayout`, `ConstraintLayout`, `ScrollView`)** | `activity_main.xml`, `activity_car_details.xml`, `activity_add_car.xml`, `activity_about.xml`, `item_car.xml` |
 | **Material Components Theme & Resources** | `themes.xml`, `colors.xml`, `strings.xml`, custom vector & shape drawables in `res/drawable/` |
 | **`RecyclerView`, `Adapter`, `ViewHolder`, `LinearLayoutManager`** | `CarAdapter.java` + `MainActivity.java` |
+| **Bundled image resources (`drawable-nodpi`, JPEG)** | `res/drawable-nodpi/car_*.jpg`, shown with `scaleType="centerCrop"` in the card and on the details screen |
 | **Click Listeners (`View.OnClickListener`)** | Buttons across all 4 Activities and row clicks via `CarAdapter.OnCarClickListener` |
 | **Explicit `Intent` & `Serializable` Intent Extras** | Navigating between all 4 Activities; passing `Car` to `CarDetailsActivity` |
 | **Implicit `Intent` (`Intent.ACTION_DIAL`)** | Launching the phone dialer in `CarDetailsActivity` |

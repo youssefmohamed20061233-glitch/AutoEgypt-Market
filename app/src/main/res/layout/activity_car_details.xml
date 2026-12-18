@@ -64,9 +64,9 @@
                 <ImageView
                     android:id="@+id/ivDetailPhoto"
                     android:layout_width="match_parent"
-                    android:layout_height="190dp"
+                    android:layout_height="220dp"
                     android:contentDescription="@string/details_title"
-                    android:scaleType="fitCenter"
+                    android:scaleType="centerCrop"
                     android:src="@drawable/ic_car_default" />
 
                 <TextView

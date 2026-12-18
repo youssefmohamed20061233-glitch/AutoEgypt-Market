@@ -1,0 +1,102 @@
+Photo credits — AutoEgypt Market
+========================================================================
+
+The ten sample listings in this app use photographs from Wikimedia Commons.
+Each photo is free-licensed; the licence and author for every file are listed
+below, together with the Commons page it came from. The files were downloaded
+at 800 px wide and re-encoded as JPEG (quality 80) for the APK. Nothing else
+was changed: no cropping, retouching or compositing.
+
+File names refer to app/src/main/res/drawable-nodpi/.
+
+------------------------------------------------------------------------
+
+Sample listing : Toyota Corolla 2020
+App file       : car_toyota_corolla.jpg
+Commons file   : File:2019-2022 Toyota Corolla.jpg
+Author         : TTTNIS
+Licence        : CC0
+Licence URL    : http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Source page    : https://commons.wikimedia.org/wiki/File%3A2019-2022_Toyota_Corolla.jpg
+
+Sample listing : Hyundai Tucson 2021
+App file       : car_hyundai_tucson.jpg
+Commons file   : File:2021 Hyundai Tucson Elite N-Line front.jpg
+Author         : LuvsMG481
+Licence        : CC BY-SA 4.0
+Licence URL    : https://creativecommons.org/licenses/by-sa/4.0
+Source page    : https://commons.wikimedia.org/wiki/File%3A2021_Hyundai_Tucson_Elite_N-Line_front.jpg
+
+Sample listing : BMW 320i 2019
+App file       : car_bmw_320i.jpg
+Commons file   : File:BMW 320i M Sport (G20) front.jpg
+Author         : Tokumeigakarinoaoshima
+Licence        : CC BY-SA 4.0
+Licence URL    : https://creativecommons.org/licenses/by-sa/4.0
+Source page    : https://commons.wikimedia.org/wiki/File%3ABMW_320i_M_Sport_%28G20%29_front.jpg
+
+Sample listing : Kia Cerato 2018
+App file       : car_kia_cerato.jpg
+Commons file   : File:2018 Kia Cerato (YD) S sedan (2018-07-19) 01.jpg
+Author         : EurovisionNim
+Licence        : CC BY-SA 4.0
+Licence URL    : https://creativecommons.org/licenses/by-sa/4.0
+Source page    : https://commons.wikimedia.org/wiki/File%3A2018_Kia_Cerato_%28YD%29_S_sedan_%282018-07-19%29_01.jpg
+
+Sample listing : Nissan Sunny 2022
+App file       : car_nissan_sunny.jpg
+Commons file   : File:2023 Nissan Versa (N18) IMG 3105.jpg
+Author         : Alexander Migl
+Licence        : CC BY-SA 4.0
+Licence URL    : https://creativecommons.org/licenses/by-sa/4.0
+Source page    : https://commons.wikimedia.org/wiki/File%3A2023_Nissan_Versa_%28N18%29_IMG_3105.jpg
+
+Sample listing : Chevrolet Optra 2008
+App file       : car_chevrolet_optra.jpg
+Commons file   : File:Chevrolet Optra facelift 01 Thailand 2022-03-24.jpg
+Author         : Navigator84
+Licence        : CC BY-SA 4.0
+Licence URL    : https://creativecommons.org/licenses/by-sa/4.0
+Source page    : https://commons.wikimedia.org/wiki/File%3AChevrolet_Optra_facelift_01_Thailand_2022-03-24.jpg
+
+Sample listing : Mercedes C180 2020
+App file       : car_mercedes_c180.jpg
+Commons file   : File:Mercedes-Benz C180.jpg
+Author         : Chin Yu Chu
+Licence        : CC BY-SA 2.0
+Licence URL    : https://creativecommons.org/licenses/by-sa/2.0
+Source page    : https://commons.wikimedia.org/wiki/File%3AMercedes-Benz_C180.jpg
+
+Sample listing : Fiat Tipo 2021
+App file       : car_fiat_tipo.jpg
+Commons file   : File:Fiat Tipo Sedan Facelift Leonberg 2022 1X7A0412.jpg
+Author         : Alexander Migl
+Licence        : CC BY-SA 4.0
+Licence URL    : https://creativecommons.org/licenses/by-sa/4.0
+Source page    : https://commons.wikimedia.org/wiki/File%3AFiat_Tipo_Sedan_Facelift_Leonberg_2022_1X7A0412.jpg
+
+Sample listing : Skoda Octavia 2019
+App file       : car_skoda_octavia.jpg
+Commons file   : File:2018 Skoda Octavia SE TDi S-A 1.6 Front.jpg
+Author         : Vauxford
+Licence        : CC BY-SA 4.0
+Licence URL    : https://creativecommons.org/licenses/by-sa/4.0
+Source page    : https://commons.wikimedia.org/wiki/File%3A2018_Skoda_Octavia_SE_TDi_S-A_1.6_Front.jpg
+
+Sample listing : Renault Megane 2020
+App file       : car_renault_megane.jpg
+Commons file   : File:Renault Megane IV Sedan 1X7A0225.jpg
+Author         : Alexander Migl
+Licence        : CC BY-SA 4.0
+Licence URL    : https://creativecommons.org/licenses/by-sa/4.0
+Source page    : https://commons.wikimedia.org/wiki/File%3ARenault_Megane_IV_Sedan_1X7A0225.jpg
+
+------------------------------------------------------------------------
+
+CC BY-SA and CC BY files are used with attribution as shown above. CC0 files
+carry no attribution requirement and are credited here for completeness.
+
+The car illustration in res/drawable/ic_car_default.xml is original artwork
+created for this project. It is used as the fallback image when a listing has no
+photo, for example a car from a brand the app has no photo for.
+

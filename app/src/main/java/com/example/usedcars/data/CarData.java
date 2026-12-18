@@ -53,7 +53,7 @@ public class CarData {
                 2020,
                 880000,
                 "First owner, automatic transmission, 62,000 km. Regularly serviced at Toyota Egypt with full history, clean interior, and cold AC.",
-                R.drawable.ic_car_toyota,
+                R.drawable.car_toyota_corolla,
                 "Ahmed Hassan",
                 "01012345678"
         ));
@@ -64,7 +64,7 @@ public class CarData {
                 2021,
                 1450000,
                 "Top-line SUV with panoramic sunroof, 48,000 km, original factory paint, rear camera, and cruise control. Located in Nasr City.",
-                R.drawable.ic_car_hyundai,
+                R.drawable.car_hyundai_tucson,
                 "Mohamed Adel",
                 "01123456789"
         ));
@@ -75,7 +75,7 @@ public class CarData {
                 2019,
                 1950000,
                 "Luxury sedan in excellent mechanical condition, 55,000 km, leather seats, iDrive navigation, and recent tire replacement.",
-                R.drawable.ic_car_bmw,
+                R.drawable.car_bmw_320i,
                 "Karim Mansour",
                 "01234567890"
         ));
@@ -86,7 +86,7 @@ public class CarData {
                 2018,
                 720000,
                 "Well-maintained family sedan, 78,000 km, alloy wheels, Bluetooth audio, parking sensors, and valid license for 2 years.",
-                R.drawable.ic_car_kia,
+                R.drawable.car_kia_cerato,
                 "Sara El-Sayed",
                 "01098765432"
         ));
@@ -97,7 +97,7 @@ public class CarData {
                 2022,
                 640000,
                 "Fuel-efficient daily commuter, 35,000 km, Super Saloon trim, dual airbags, ABS, and spotless exterior.",
-                R.drawable.ic_car_nissan,
+                R.drawable.car_nissan_sunny,
                 "Mostafa Ibrahim",
                 "01554321098"
         ));
@@ -105,10 +105,10 @@ public class CarData {
         sampleCars.add(new Car(
                 "Chevrolet",
                 "Optra",
-                2021,
-                560000,
-                "Highline edition with sunroof, 51,000 km, smooth automatic gearbox, and low maintenance costs. Ready for inspection.",
-                R.drawable.ic_car_chevrolet,
+                2008,
+                320000,
+                "Well-kept 1.6 sedan, 168,000 km, automatic gearbox, cold AC and full service history. Cheap to maintain and ready for inspection.",
+                R.drawable.car_chevrolet_optra,
                 "Youssef Tarek",
                 "01187654321"
         ));
@@ -119,7 +119,7 @@ public class CarData {
                 2020,
                 2450000,
                 "AMG exterior package, 42,000 km, digital cockpit, ambient lighting, and authorized dealer service records.",
-                R.drawable.ic_car_mercedes,
+                R.drawable.car_mercedes_c180,
                 "Hany Nabil",
                 "01022334455"
         ));
@@ -130,7 +130,7 @@ public class CarData {
                 2021,
                 690000,
                 "Spacious sedan with large trunk, 44,000 km, touchscreen display, 6 airbags, and very clean interior.",
-                R.drawable.ic_car_fiat,
+                R.drawable.car_fiat_tipo,
                 "Nourhan Samy",
                 "01299887766"
         ));
@@ -141,7 +141,7 @@ public class CarData {
                 2019,
                 1150000,
                 "A7 Ambition trim, 68,000 km, turbo engine with great highway stability, DSG gearbox, and recent full service.",
-                R.drawable.ic_car_skoda,
+                R.drawable.car_skoda_octavia,
                 "Omar Fathy",
                 "01144556677"
         ));
@@ -152,7 +152,7 @@ public class CarData {
                 2020,
                 820000,
                 "Dynamic Plus trim, 59,000 km, push-button start, LED headlights, dual-zone climate control, and clean paint.",
-                R.drawable.ic_car_renault,
+                R.drawable.car_renault_megane,
                 "Tamer Mahmoud",
                 "01066778899"
         ));
@@ -206,7 +206,8 @@ public class CarData {
     }
 
     /**
-     * Selects a matching vector drawable for known brands, or a default car icon otherwise.
+     * Returns the bundled photo for a known brand, or the default illustration otherwise.
+     * The photos live in res/drawable-nodpi; the illustration is only a fallback.
      */
     public static int getDrawableForBrand(String brand) {
         if (brand == null) {
@@ -214,25 +215,25 @@ public class CarData {
         }
         String normalized = brand.trim().toLowerCase(Locale.US);
         if (normalized.contains("toyota")) {
-            return R.drawable.ic_car_toyota;
+            return R.drawable.car_toyota_corolla;
         } else if (normalized.contains("hyundai")) {
-            return R.drawable.ic_car_hyundai;
+            return R.drawable.car_hyundai_tucson;
         } else if (normalized.contains("bmw")) {
-            return R.drawable.ic_car_bmw;
+            return R.drawable.car_bmw_320i;
         } else if (normalized.contains("kia")) {
-            return R.drawable.ic_car_kia;
+            return R.drawable.car_kia_cerato;
         } else if (normalized.contains("nissan")) {
-            return R.drawable.ic_car_nissan;
+            return R.drawable.car_nissan_sunny;
         } else if (normalized.contains("chevrolet")) {
-            return R.drawable.ic_car_chevrolet;
+            return R.drawable.car_chevrolet_optra;
         } else if (normalized.contains("mercedes")) {
-            return R.drawable.ic_car_mercedes;
+            return R.drawable.car_mercedes_c180;
         } else if (normalized.contains("fiat")) {
-            return R.drawable.ic_car_fiat;
+            return R.drawable.car_fiat_tipo;
         } else if (normalized.contains("skoda")) {
-            return R.drawable.ic_car_skoda;
+            return R.drawable.car_skoda_octavia;
         } else if (normalized.contains("renault")) {
-            return R.drawable.ic_car_renault;
+            return R.drawable.car_renault_megane;
         }
         return R.drawable.ic_car_default;
     }
