@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_primary">#1B4965</color>
+    <color name="color_primary_dark">#123347</color>
+    <color name="color_accent">#E67E22</color>
+    <color name="color_background">#F4F6F9</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_card_border">#DCE3EA</color>
+    <color name="color_text_primary">#1C2833</color>
+    <color name="color_text_secondary">#5D6D7E</color>
+    <color name="color_price">#1E8449</color>
+    <color name="color_badge_bg">#EBF3F9</color>
+    <color name="color_white">#FFFFFF</color>
+    <color name="color_input_border">#CBD5E1</color>
+    <color name="color_secondary_btn">#E2E8F0</color>
+</resources>

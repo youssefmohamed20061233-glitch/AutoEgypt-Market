@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Components theme with no default ActionBar (screens use custom XML headers) -->
+    <style name="Theme.UsedCarsMarketplace" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorPrimaryVariant">@color/color_primary_dark</item>
+        <item name="colorOnPrimary">@color/color_white</item>
+        <item name="colorSecondary">@color/color_accent</item>
+        <item name="colorOnSecondary">@color/color_white</item>
+        <item name="android:statusBarColor">@color/color_primary_dark</item>
+        <item name="android:windowBackground">@color/color_background</item>
+    </style>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Rounded navy background -->
+    <path
+        android:fillColor="#1B4965"
+        android:pathData="M24,8 L84,8 A16,16 0 0,1 100,24 L100,84 A16,16 0 0,1 84,100 L24,100 A16,16 0 0,1 8,84 L8,24 A16,16 0 0,1 24,8 Z" />
+
+    <!-- Car body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,60 L27,45 C28.5,41 32,38 37,38 L69,38 C74,38 77.5,41 79,45 L85,56 C87,57 88,59 88,62 L88,68 C88,70 86,72 84,72 L24,72 C22,72 20,70 20,68 L20,63 C20,61 21,60 22,60 Z" />
+
+    <!-- Windows -->
+    <path
+        android:fillColor="#1B4965"
+        android:pathData="M32,54 L36,43 L52,43 L52,54 Z" />
+    <path
+        android:fillColor="#1B4965"
+        android:pathData="M56,54 L56,43 L70,43 L75,54 Z" />
+
+    <!-- Accent bumper stripe -->
+    <path
+        android:fillColor="#E67E22"
+        android:pathData="M22,62 L86,62 L86,65 L22,65 Z" />
+
+    <!-- Wheels -->
+    <path
+        android:fillColor="#123347"
+        android:pathData="M35,64 A8,8 0 1,0 35,80 A8,8 0 1,0 35,64 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,68 A4,4 0 1,0 35,76 A4,4 0 1,0 35,68 Z" />
+    <path
+        android:fillColor="#123347"
+        android:pathData="M73,64 A8,8 0 1,0 73,80 A8,8 0 1,0 73,64 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,68 A4,4 0 1,0 73,76 A4,4 0 1,0 73,68 Z" />
+</vector>
