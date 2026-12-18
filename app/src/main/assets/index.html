@@ -109,7 +109,7 @@
 
     <div class="cols">
       <aside class="filters">
-        <div class="fhead"><b>تصفية النتائج</b><span><span class="num" id="filterCount">0</span> نتيجة</span></div>
+        <div class="fhead"><b>تصفية النتائج</b><span><span class="num" id="filterCount">0</span> نتيجة</span><button class="fclose" id="filterClose" type="button" aria-label="إغلاق">&#10005;</button></div>
 
         <div class="fsec">
           <h4>الماركة</h4>
@@ -162,6 +162,12 @@
       </aside>
 
       <main>
+        <div class="mbar">
+          <button class="mfilter" id="filterToggle" type="button">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+            تصفية النتائج
+          </button>
+        </div>
         <div class="grid" id="grid"></div>
         <div id="emptyState" class="empty hidden">
           <b>لا توجد سيارات مطابقة</b>
@@ -235,5 +241,36 @@
 </div></footer>
 
 <script src="app.js"></script>
+<script>
+/* Phone layout: the filter rail lives behind a button on narrow screens */
+(function () {
+  var panel = document.querySelector('.filters');
+  var toggle = document.getElementById('filterToggle');
+  var closeBtn = document.getElementById('filterClose');
+  var applyBtn = document.getElementById('applyBtn');
+  if (!panel) return;
+
+  function openPanel() {
+    panel.classList.add('open');
+    document.body.classList.add('filters-open');
+  }
+  function closePanel() {
+    panel.classList.remove('open');
+    document.body.classList.remove('filters-open');
+  }
+
+  if (toggle) toggle.addEventListener('click', openPanel);
+  if (closeBtn) closeBtn.addEventListener('click', closePanel);
+  if (applyBtn) applyBtn.addEventListener('click', function () {
+    setTimeout(closePanel, 40);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closePanel();
+  });
+
+  /* #filters opens the panel directly */
+  if (location.hash === '#filters') openPanel();
+})();
+</script>
 </body>
 </html>
